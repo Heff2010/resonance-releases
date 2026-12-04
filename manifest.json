@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
+    "versions": [
+      {
+        "version": "0.1.0.0",
+        "changelog": "- Sonic analysis engine prototype\n- Fix model download and show scan progress\n- Add artists command, current speed, and fix memory report\n- Jellyfin plugin, engine API, and metadata fixes (includes #4, #5)\n- Housekeeping: README status, roadmap and licences\n- README: app plan and tested plugin\n- Project gameplan, rules and workstreams\n- Engine: request logging by default, API v1, API reference\n- Release pipeline, published-image compose, and Unraid template",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.1.0/resonance_0.1.0.0.zip",
+        "checksum": "6255a09e32dc633bfdd8219061d7fcdf",
+        "timestamp": "2026-12-04T21:50:14Z"
+      }
+    ],
+    "name": "Resonance",
+    "description": "Replaces Jellyfin's genre-based Instant Mix with sonic radio from a Resonance engine, so every app that uses Instant Mix gets mixes based on how songs sound. Falls back to Jellyfin's own Instant Mix when the engine is unreachable.",
+    "overview": "Sonic Instant Mix powered by a Resonance analysis engine.",
+    "owner": "Heff2010",
+    "category": "General"
+  }
+]
