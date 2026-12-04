@@ -4,7 +4,7 @@
     "versions": [
       {
         "version": "0.1.0.0",
-        "changelog": "- Sonic analysis engine prototype\n- Fix model download and show scan progress\n- Add artists command, current speed, and fix memory report\n- Jellyfin plugin, engine API, and metadata fixes (includes #4, #5)\n- Housekeeping: README status, roadmap and licences\n- README: app plan and tested plugin\n- Project gameplan, rules and workstreams\n- Engine: request logging by default, API v1, API reference\n- Release pipeline, published-image compose, and Unraid template",
+        "changelog": "The first packaged release of Resonance.\n\nWhat's in it\n- Sonic analysis engine: analyzes your library and builds mixes from how songs actually sound, not genre tags.\n- Jellyfin plugin: replaces Instant Mix with Resonance's sonic mix in every Jellyfin app, and falls back to the normal mix if Resonance is offline.\n- Request logging: every Instant Mix shows up in Resonance's logs.\n\nInstalling / upgrading\n- Engine: published as a Docker image, so updates are `docker compose pull && docker compose up -d`.\n- Plugin: install and update from Jellyfin's plugin catalog instead of copying the dll by hand.\n- An Unraid Docker-tab template is included.",
         "targetAbi": "12.4.0.0",
         "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.1.0/resonance_0.1.0.0.zip",
         "checksum": "6255a09e32dc633bfdd8219061d7fcdf",
