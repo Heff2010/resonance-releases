@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.2.1.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift playlists now come out full length, change sound evenly from start to end, and keep artists spread out.\n\n### Fixes\n- Drift could stop well short of the number of songs you asked for, make a few big jumps, and end on several songs by the same artist. It now plans the whole playlist at once, so you get the full count, smaller steps between songs, and never the same artist twice in a row.\n- Pointing Drift at an Emby server instead of Jellyfin used to fail with a confusing \"API key\" error. It now says the address is Emby and to use your Jellyfin address.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** nothing changed; no restart needed.\n- To make a Drift, run in the Unraid terminal, changing the songs, address, key and user:\n  `docker exec resonance resonance drift \"Artist - Start Song\" \"Artist - End Song\" -n 20 --playlist \"My Drift\" --jellyfin-url http://YOUR-SERVER:8096 --jellyfin-key YOUR_KEY --jellyfin-user YourUser`",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.2.1/resonance_0.2.1.0.zip",
+        "checksum": "dedf5c46456a2ea08f1d009712e12656",
+        "timestamp": "2026-12-04T22:54:01Z"
+      },
+      {
         "version": "0.2.0.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nResonance can now build a playlist that drifts from one song to another, and save it straight into Jellyfin.\n\n### What's new\n- **Drift:** pick a start song and an end song, and Resonance builds a playlist that moves between them in small, even steps. Each song sounds like a natural next step from the one before, and artists are spread out. Each Drift between the same two songs comes out a little different.\n- Drifts are saved as normal Jellyfin playlists, so they play in every Jellyfin app.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.\n- To make a Drift, create a Jellyfin API key (Dashboard > API Keys > +), then run in the Unraid terminal, changing the songs, address, key and user:\n  `docker exec resonance resonance drift \"Linkin Park - Numb\" \"Muse - Uprising\" -n 20 --playlist \"Numb to Uprising\" --jellyfin-url http://192.168.1.10:8096 --jellyfin-key PASTE_KEY --jellyfin-user YourUser`",
         "targetAbi": "12.4.0.0",
