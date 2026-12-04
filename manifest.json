@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.2.2.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift now travels all the way from your start song to your end song, through songs by other artists that sound alike, with no big jump at the end.\n\n### What's new\n- Drift plans a route through your library using similar-sounding songs as stepping stones. The change in sound is spread across the playlist, and every step stays as small as your library allows.\n- No artist plays twice in a row, and skits, intros and second copies of the same song are skipped.\n- Two Drifts between the same songs come out different. Add `--seed` with a number to repeat one.\n- When a song name matches several tracks, Drift says which one it picked and lists the rest. Add a word from the album to choose another, for example `\"Ring of Fire Folsom\"`.\n- Drift now shows, for each song, how close it is to the end song.\n\n### Fixes\n- Drift could wander off into a different style and then leap into the end song. It now always heads there steadily.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** nothing changed; no restart needed.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.2.2/resonance_0.2.2.0.zip",
+        "checksum": "5a8b67b4d87d34600e31b30e779c4b61",
+        "timestamp": "2026-12-04T23:41:17Z"
+      },
+      {
         "version": "0.2.1.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift playlists now come out full length, change sound evenly from start to end, and keep artists spread out.\n\n### Fixes\n- Drift could stop well short of the number of songs you asked for, make a few big jumps, and end on several songs by the same artist. It now plans the whole playlist at once, so you get the full count, smaller steps between songs, and never the same artist twice in a row.\n- Pointing Drift at an Emby server instead of Jellyfin used to fail with a confusing \"API key\" error. It now says the address is Emby and to use your Jellyfin address.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** nothing changed; no restart needed.\n- To make a Drift, run in the Unraid terminal, changing the songs, address, key and user:\n  `docker exec resonance resonance drift \"Artist - Start Song\" \"Artist - End Song\" -n 20 --playlist \"My Drift\" --jellyfin-url http://YOUR-SERVER:8096 --jellyfin-key YOUR_KEY --jellyfin-user YourUser`",
         "targetAbi": "12.4.0.0",
