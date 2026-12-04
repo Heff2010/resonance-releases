@@ -1,5 +1,7 @@
 # Resonance releases
 
+> **EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.
+
 Public downloads for the Resonance Jellyfin plugin. The source lives in a
 private repo; this one holds only the plugin zips (under Releases) and the
 catalog manifest that Jellyfin reads.
