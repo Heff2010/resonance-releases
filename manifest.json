@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.2.0.0",
+        "changelog": "Resonance can now build a playlist that drifts from one song to another, and save it straight into Jellyfin.\n\n### What's new\n- **Drift:** pick a start song and an end song, and Resonance builds a playlist that moves between them in small, even steps. Each song sounds like a natural next step from the one before, and artists are spread out. Each Drift between the same two songs comes out a little different.\n- Drifts are saved as normal Jellyfin playlists, so they play in every Jellyfin app.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.\n- To make a Drift, create a Jellyfin API key (Dashboard > API Keys > +), then run in the Unraid terminal, changing the songs, address, key and user:\n  `docker exec resonance resonance drift \"Linkin Park - Numb\" \"Muse - Uprising\" -n 20 --playlist \"Numb to Uprising\" --jellyfin-url http://192.168.1.10:8096 --jellyfin-key PASTE_KEY --jellyfin-user Jacob`",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.2.0/resonance_0.2.0.0.zip",
+        "checksum": "1ddc2e6ff19a7986adfe66649a2cc0e6",
+        "timestamp": "2026-12-04T22:22:56Z"
+      },
+      {
         "version": "0.1.0.0",
         "changelog": "The first packaged release of Resonance.\n\nWhat's in it\n- Sonic analysis engine: analyzes your library and builds mixes from how songs actually sound, not genre tags.\n- Jellyfin plugin: replaces Instant Mix with Resonance's sonic mix in every Jellyfin app, and falls back to the normal mix if Resonance is offline.\n- Request logging: every Instant Mix shows up in Resonance's logs.\n\nInstalling / upgrading\n- Engine: published as a Docker image, so updates are `docker compose pull && docker compose up -d`.\n- Plugin: install and update from Jellyfin's plugin catalog instead of copying the dll by hand.\n- An Unraid Docker-tab template is included.",
         "targetAbi": "12.4.0.0",
