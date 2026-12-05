@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.2.4.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift playlists now move from the start song to the end song at a steadier pace, with fewer songs that feel out of place.\n\n### What's new\n- Live recordings, remixes and holiday songs stay out of the middle of a Drift unless you start or end on one. A mostly-Christmas album counts as holiday as a whole.\n- The end song's artist no longer shows up in the few songs right before the end.\n- In-between songs stay closer in sound to the start or the end, so there are fewer odd genre detours.\n\n### Fixes\n- The sound now changes evenly through the playlist instead of stalling and then jumping.\n- Searching \"artist title\" without a dash now picks the exact song (for example \"check\" rather than \"check up\").\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.2.4/resonance_0.2.4.0.zip",
+        "checksum": "0b607467836c701d6ec1bef7791d6efc",
+        "timestamp": "2026-12-05T09:41:44Z"
+      },
+      {
         "version": "0.2.3.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift now spreads the journey evenly across the whole playlist, and picks the original version of a song you name.\n\n### What's new\n- Drift moves from the start song's sound to the end song's at a steady pace. The halfway song sounds about halfway, instead of the change all happening near the end.\n- A new **along** column shows how far each song has travelled, from 0% (sounds like the start) to 100% (sounds like the end).\n\n### Fixes\n- When a song name matches several tracks, Drift now picks the original studio recording over live, demo, outtake and remix versions, then the earliest release over later compilations. It still lists the others, and you can add an album word to pick one.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** nothing changed; no restart needed.",
         "targetAbi": "12.4.0.0",
