@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.2.5.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nWindows Media (.wma) songs now show their artist, title and album in Resonance, instead of \"Unknown artist\".\n\n### Fixes\n- Tags on .wma files are now read properly. Before, every .wma song showed as \"Unknown artist\", which also meant radio and Drift couldn't keep the same artist from repeating.\n- Songs already analyzed get fixed automatically. The first scan after updating reads every song's tags once more and keeps all the analysis, so nothing has to be re-analyzed. Your music files are never changed.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** no change in this release.\n- Nothing else to do. Within a few minutes, `docker compose logs -f` shows a line like `Scan: 0 added, 0 changed, 0 removed, tags re-read for 7040`.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.2.5/resonance_0.2.5.0.zip",
+        "checksum": "c3a5ce753f73075808c441888f7b30d1",
+        "timestamp": "2026-12-05T10:01:33Z"
+      },
+      {
         "version": "0.2.4.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nDrift playlists now move from the start song to the end song at a steadier pace, with fewer songs that feel out of place.\n\n### What's new\n- Live recordings, remixes and holiday songs stay out of the middle of a Drift unless you start or end on one. A mostly-Christmas album counts as holiday as a whole.\n- The end song's artist no longer shows up in the few songs right before the end.\n- In-between songs stay closer in sound to the start or the end, so there are fewer odd genre detours.\n\n### Fixes\n- The sound now changes evenly through the playlist instead of stalling and then jumping.\n- Searching \"artist title\" without a dash now picks the exact song (for example \"check\" rather than \"check up\").\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.",
         "targetAbi": "12.4.0.0",
