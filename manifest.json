@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.4.0.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nThis release adds the Resonance music player: a music-only player that lives inside Jellyfin and signs in with your Jellyfin account. Open it at your Jellyfin address with /Resonance/web on the end.\n\n### What's new\n- **Resonance music player** at `<your Jellyfin address>/Resonance/web`. Nothing new to expose to the internet: if you can reach Jellyfin, you can reach the player.\n- **Sign in** with your Jellyfin username and password, or with Quick Connect.\n- **Your library:** artists, albums and playlists, plus recently added and recently played on the home page.\n- **Search** songs, albums and artists.\n- **Play queue:** play next, add to queue, reorder, remove, shuffle and repeat. The queue is kept when you close the tab.\n- **Keep playing:** play a single song and a Mix from it follows straight away. When an album or the queue is about to end, a Mix from the last song keeps the music going. The \u221e button on the player bar turns this off.\n- **Now playing** with big cover art and lyrics, when your files have them.\n- **Mix and Drift** in the player, with song suggestions as you type and a choice of lengths. Save any result as a Jellyfin playlist.\n- Media keys and lock-screen controls work, and plays count in Jellyfin.\n- The plugin's settings page and the Resonance tools page now link to the player.\n\n### Upgrading\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it. The player comes with it.\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d` (nothing new in the engine this time, so this is optional).\n- Nothing else to do.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.4.0/resonance_0.4.0.0.zip",
+        "checksum": "483d5699342d06dc3c4230af1631edc2",
+        "timestamp": "2026-12-05T11:01:42Z"
+      },
+      {
         "version": "0.3.0.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nThis release lets you try Mix and Drift right inside Jellyfin's dashboard and save the results as playlists. It also adds the endpoints that future Resonance apps will use, so they only ever talk to Jellyfin.\n\n### What's new\n- **Resonance tools page:** a new page in Jellyfin's dashboard side menu, under Plugins. It shows whether the engine is online and how many songs are analyzed.\n- **Mix:** pick a seed song and how many songs you want, and get songs that sound like it.\n- **Drift:** pick a start song, an end song and a length, and get a playlist that travels from one to the other.\n- **Song suggestions as you type**, with a note on songs that aren't analyzed yet.\n- **Save as playlist:** keep any Mix or Drift as a normal Jellyfin playlist that plays in every Jellyfin app.\n- **Resonance endpoints on Jellyfin:** sonic features are now available through Jellyfin's own sign-in. Each user only ever gets songs from the libraries they can open.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d` (nothing new in the engine this time, so this is optional).\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.\n- Nothing else to do.",
         "targetAbi": "12.4.0.0",
@@ -68,8 +76,8 @@
       }
     ],
     "name": "Resonance",
-    "description": "EXPERIMENTAL: an early project; expect bugs and breaking changes. Replaces Jellyfin's genre-based Instant Mix with sonic radio from a Resonance engine, so every app that uses Instant Mix gets mixes based on how songs sound. Falls back to Jellyfin's own Instant Mix when the engine is unreachable.",
-    "overview": "EXPERIMENTAL. Sonic Instant Mix powered by a Resonance analysis engine.",
+    "description": "EXPERIMENTAL: an early project; expect bugs and breaking changes. Replaces Jellyfin's genre-based Instant Mix with sonic radio from a Resonance engine, so every app that uses Instant Mix gets mixes based on how songs sound. Falls back to Jellyfin's own Instant Mix when the engine is unreachable. Also adds the Resonance music player at <your Jellyfin address>/Resonance/web, which signs in with your Jellyfin account.",
+    "overview": "EXPERIMENTAL. Sonic Instant Mix and a music player, powered by a Resonance analysis engine.",
     "owner": "Heff2010",
     "category": "General"
   }
