@@ -3,6 +3,14 @@
     "guid": "6d3f2c1a-8b47-4e5f-9a0b-2c4d6e8f1a3b",
     "versions": [
       {
+        "version": "0.6.1.0",
+        "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nAnalysis is much faster, on the CPU and on an NVIDIA GPU. Your existing results stay exactly as they are.\n\n### What's new\n- The model now works on several songs at once and stays ready between songs, instead of setting up again for each one. On a CPU that cuts the model's time per song by about 4x, and a GPU gains more.\n- Song fingerprints come out exactly the same as before, so nothing needs re-analyzing.\n- `resonance bench` now times reading the songs and the model separately, and says which one is holding analysis back.\n\n### Fixes\n- The \"Start cannot spawn child process\" error when analyzing on an NVIDIA GPU is gone.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.\n- Nothing else to do.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/Heff2010/resonance-releases/releases/download/v0.6.1/resonance_0.6.1.0.zip",
+        "checksum": "ca70e89f57a16709aea3e1437a51500f",
+        "timestamp": "2026-12-05T23:50:17Z"
+      },
+      {
         "version": "0.6.0.0",
         "changelog": "**EXPERIMENTAL:** Resonance is an early, experimental project. Expect bugs and breaking changes between versions, and use it at your own risk.\n\nResonance can now use an NVIDIA graphics card to analyze your music. There is still one image: if the container is given a GPU, analysis uses it, and if not, it runs on the CPU as before.\n\n### What's new\n- Analysis uses an NVIDIA GPU automatically when the container is given one. Cards from the GTX 10 series (Pascal) onwards are supported. Without a GPU, or if the GPU can't be used, analysis runs on the CPU.\n- The log says which one is in use: `Analysis device: NVIDIA GPU: <your card>`, or `Analysis device: CPU (<why>)`.\n- New `resonance bench` command: times analysis on 50 of your songs without saving anything, so you can compare CPU and GPU speeds.\n\n### Upgrading\n- **Engine:** `cd /mnt/user/appdata/resonance && docker compose pull && docker compose up -d`\n- **Jellyfin plugin:** updates itself from the catalog; restart Jellyfin to load it.\n- The image is about 3 GB bigger than before, because it now carries the GPU libraries. That's a one-time download of roughly 1.5 to 2 GB.\n- To use a GPU, uncomment `runtime: nvidia` in docker-compose.yml (or add `--runtime=nvidia` to Extra Parameters in the Unraid template). If your docker-compose.yml has a `CUDA_VISIBLE_DEVICES: \"-1\"` line, delete it: that line forces the CPU.",
         "targetAbi": "12.4.0.0",
